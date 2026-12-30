@@ -186,3 +186,4 @@
 2026-12-27T12:17:25-0500 | 200 OK | POST /api/v1/siigo/sync/cron | mode=incremental invoices=0 purchases=0 vouchers=0 receipts=0 updated=2547
 2026-12-28T16:24:42-0500 | 200 OK | POST /api/v1/siigo/sync/cron | mode=incremental invoices=0 purchases=2 vouchers=0 receipts=2 updated=2532
 2026-12-29T13:38:39-0500 | 200 OK | POST /api/v1/siigo/sync/cron | mode=incremental invoices=0 purchases=0 vouchers=0 receipts=0 updated=2524
+2026-12-30T18:03:16-0500 | 200 OK | POST /api/v1/siigo/sync/cron | mode=incremental invoices=0 purchases=12 vouchers=0 receipts=0 updated=2516
